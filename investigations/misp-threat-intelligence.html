@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MISP Threat Intelligence — Hossam Hashem</title><link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>soc-portfolio / investigations / misp-threat-intelligence</span><span class="status">COMPLETED — DEVELOPMENT LAB</span></div></div>
+  <div class="report-body">
+    <a class="back-link" href="../index.html">← Back to case log</a>
+    <div class="closed-banner">✔ Completed — deployed a MISP test instance and created an IOC event</div>
+    <h1>Deploying MISP for Threat Intelligence</h1>
+    <div class="report-meta">
+      <span class="key">Platform</span><span class="val">Security Blue Team Lab · MISP</span>
+      <span class="key">Category</span><span class="val">Threat Intelligence / IOC Management</span>
+      <span class="key">Environment</span><span class="val">MISP virtual appliance · VirtualBox</span>
+      <span class="key">Analyst</span><span class="val">Hossam Hashem</span>
+    </div>
+    <h2>// Objective</h2>
+    <p>Explore a development deployment of MISP, configure its web access, ingest community threat intelligence, and create an event containing indicators from a public APT28 report.</p>
+    <h2>// Work Completed</h2>
+    <ul>
+      <li>Imported and network-configured the MISP appliance, then set its base URL for access from the host.</li>
+      <li>Reviewed users and organizations and configured dashboard widgets for worker health and trending tags.</li>
+      <li>Enabled selected threat feeds, started background workers, and reviewed imported events, tags, indicators, and ATT&amp;CK mappings.</li>
+      <li>Created an organization-scoped APT28 event and used the free-text import workflow to parse domains and command-and-control IP addresses into typed indicators.</li>
+    </ul>
+    <h2>// Outcome</h2>
+    <p>Demonstrated the end-to-end flow from feed ingestion to curated event creation, including organization-level handling, IOC classification, tags, and event context. The source lesson describes a development environment; production deployment requires appropriate hardening.</p>
+    <h2>// Skills</h2>
+    <p><span class="mitre-tag">MISP Administration</span><span class="mitre-tag">Threat Feeds</span><span class="mitre-tag">IOC Enrichment</span><span class="mitre-tag">ATT&amp;CK Mapping</span><span class="mitre-tag">Threat Sharing</span></p>
+  </div>
+  <footer><div class="container"><p>hossam_hashem@outlook.com &nbsp;·&nbsp; Cairo</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autopsy Disk Analysis — Hossam Hashem</title><link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>soc-portfolio / investigations / autopsy-disk-analysis</span><span class="status">DIGITAL FORENSICS — DISK IMAGE</span></div></div>
+  <div class="report-body">
+    <a class="back-link" href="../index.html">← Back to case log</a>
+    <div class="closed-banner">✔ Forensic workflow documented — Windows image, artifacts, and virtual filesystem review</div>
+    <h1>Autopsy Disk Image Analysis</h1>
+    <div class="report-meta">
+      <span class="key">Platform</span><span class="val">Autopsy</span>
+      <span class="key">Category</span><span class="val">Digital Forensics / Host Investigation</span>
+      <span class="key">Evidence</span><span class="val">Training laptop disk image</span>
+      <span class="key">Analyst</span><span class="val">Hossam Hashem</span>
+    </div>
+    <h2>// Workflow</h2>
+    <p>Created a new Autopsy case in a dedicated base directory, added the supplied laptop disk image as a data source, and selected the indicated ingest modules to process the image for relevant artifacts.</p>
+    <h2>// Examination Areas</h2>
+    <ul>
+      <li><strong>Operating system and host identity:</strong> reviewed Operating System Information artifacts.</li>
+      <li><strong>Browser activity:</strong> searched Web Downloads for timestamped downloads and their URLs.</li>
+      <li><strong>User activity:</strong> examined Recent Documents shortcut artifacts to recover the target file path.</li>
+      <li><strong>Filesystem:</strong> browsed the primary volume and inspected a directory entry under Program Files.</li>
+      <li><strong>Account activity:</strong> reviewed OS Accounts for the local administrator's last access.</li>
+    </ul>
+    <h2>// Forensic Notes</h2>
+    <p>The supplied walkthrough identifies the artifact categories and navigation steps, but the screenshot-only values for the OS version, hostname, download names and URLs, file path, directory size, and account timestamp were not included as text. Those specific findings are therefore left unreported here rather than guessed.</p>
+    <h2>// Skills</h2>
+    <p><span class="mitre-tag">Autopsy</span><span class="mitre-tag">Disk Image Ingest</span><span class="mitre-tag">Windows Artifacts</span><span class="mitre-tag">Browser History</span><span class="mitre-tag">LNK Analysis</span><span class="mitre-tag">Filesystem Review</span></p>
+  </div>
+  <footer><div class="container"><p>hossam_hashem@outlook.com &nbsp;·&nbsp; Cairo</p></div></footer>
+</body>
+</html>

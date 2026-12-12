@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Active Directory Lab Build — Hossam Hashem</title><link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>soc-portfolio / investigations / active-directory-lab</span><span class="status">LAB BUILD — WINDOWS DOMAIN</span></div></div>
+  <div class="report-body">
+    <a class="back-link" href="../index.html">← Back to case log</a>
+    <div class="closed-banner">✔ Enterprise lab design — Windows Server domain controller and Windows 10 clients</div>
+    <h1>Active Directory Lab Build</h1>
+    <div class="report-meta">
+      <span class="key">Platform</span><span class="val">VMware · Windows Server 2019 · Windows 10</span>
+      <span class="key">Category</span><span class="val">Identity / Enterprise Infrastructure</span>
+      <span class="key">Topology</span><span class="val">1 domain controller · 2 domain workstations</span>
+      <span class="key">Analyst</span><span class="val">Hossam Hashem</span>
+    </div>
+    <h2>// Objective</h2>
+    <p>Build a small Windows enterprise domain to understand the identity infrastructure and routine administration that SOC and DFIR investigations often depend on.</p>
+    <h2>// Lab Design</h2>
+    <ul>
+      <li>Provision a Windows Server 2019 virtual machine and install Active Directory Domain Services.</li>
+      <li>Promote the server to a domain controller by creating a new forest and configuring Directory Services Restore Mode.</li>
+      <li>Create domain users and optionally assign Domain Admins membership to understand privileged group administration.</li>
+      <li>Configure two Windows 10 workstations to use the domain controller for DNS, join them to the domain, and verify their computer objects in Active Directory Users and Computers.</li>
+      <li>Take VM snapshots to preserve a clean baseline for repeatable lab work.</li>
+    </ul>
+    <h2>// Security Relevance</h2>
+    <p>The lab provides context for domain authentication, privileged accounts and groups, workstation enrollment, DNS dependencies, and the domain controller as a high-value source of identity and activity records during investigations.</p>
+    <h2>// Skills</h2>
+    <p><span class="mitre-tag">Active Directory</span><span class="mitre-tag">Windows Server</span><span class="mitre-tag">Domain Services</span><span class="mitre-tag">Identity Administration</span><span class="mitre-tag">Virtualization</span></p>
+  </div>
+  <footer><div class="container"><p>hossam_hashem@outlook.com &nbsp;·&nbsp; Cairo</p></div></footer>
+</body>
+</html>
